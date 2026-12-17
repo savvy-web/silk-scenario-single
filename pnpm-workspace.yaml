@@ -1,0 +1,7 @@
+autoInstallPeers: true
+configDependencies:
+  "@savvy-web/pnpm-plugin-silk": 0.57.8
+minimumReleaseAgeExclude:
+  - "@savvy-web/pnpm-plugin-silk"
+packages:
+  - .

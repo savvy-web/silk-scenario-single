@@ -1,1 +1,1 @@
-export const manualCheck = 1;
+export const manualCheck = 2;

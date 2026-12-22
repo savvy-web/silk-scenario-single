@@ -1,42 +1,42 @@
 {
-	"name": "@savvy-web/silk-scenario-single",
-	"version": "0.0.0",
-	"private": true,
-	"description": "Silk scenario test repository: one package with a build, every Savvy Web check green.",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/savvy-web/silk-scenario-single.git"
-	},
-	"license": "MIT",
-	"type": "module",
-	"scripts": {
-		"build": "tsc --noEmit",
-		"lint": "biome check --max-diagnostics=none",
-		"lint:fix": "biome check --write --max-diagnostics=none",
-		"lint:md": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc",
-		"lint:md:fix": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc --fix",
-		"prepare": "husky"
-	},
-	"devDependencies": {
-		"@savvy-web/silk": "catalog:silk",
-		"@types/node": "^26.6.0",
-		"typescript": "7.1.0-beta"
-	},
-	"engines": {
-		"node": ">=24.11.0"
-	},
-	"devEngines": {
-		"packageManager": {
-			"name": "pnpm",
-			"version": "12.29.0",
-			"onFail": "download"
-		},
-		"runtime": [
-			{
-				"name": "node",
-				"version": "26.14.0",
-				"onFail": "ignore"
-			}
-		]
-	}
+  "name": "@savvy-web/silk-scenario-single",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Silk scenario test repository: one package with a build, every Savvy Web check green.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/savvy-web/silk-scenario-single.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && sleep 240",
+    "lint": "biome check --max-diagnostics=none",
+    "lint:fix": "biome check --write --max-diagnostics=none",
+    "lint:md": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc",
+    "lint:md:fix": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc --fix",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@savvy-web/silk": "catalog:silk",
+    "@types/node": "^26.6.0",
+    "typescript": "7.1.0-beta"
+  },
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    },
+    "runtime": [
+      {
+        "name": "node",
+        "version": "26.14.0",
+        "onFail": "ignore"
+      }
+    ]
+  }
 }

@@ -1,0 +1,13 @@
+{
+	"$schema": "https://unpkg.com/@changesets/config@4.0.0/schema.json",
+	"access": "restricted",
+	"baseBranch": "main",
+	"changelog": ["@savvy-web/silk/changelog", { "repo": "savvy-web/silk-scenario-single" }],
+	"commit": false,
+	"fixed": [],
+	"format": false,
+	"ignore": [],
+	"linked": [],
+	"privatePackages": { "tag": true, "version": true },
+	"updateInternalDependencies": "patch"
+}

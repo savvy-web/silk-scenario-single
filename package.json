@@ -11,7 +11,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "tsc --noEmit",
-		"ci:version": "savvy changeset version && echo stray > stray-file.txt",
+		"ci:version": "savvy changeset version",
 		"lint": "biome check --max-diagnostics=none",
 		"lint:fix": "biome check --write --max-diagnostics=none",
 		"lint:md": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc",

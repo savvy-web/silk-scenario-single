@@ -1,3 +1,4 @@
+# Dispatched by the Savvy Web bot.
 # Pull request checks, run by savvy-web/silk two ways while the Savvy Web bot takes over from the inline plan:
 #
 # - "Silk checks": an inline plan on pull_request and merge_group. It stays the required check.

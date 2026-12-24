@@ -1,5 +1,17 @@
 # @savvy-web/silk-scenario-single
 
+## 1.0.1
+
+### Bug Fixes
+
+- A change after the first release. [#117][#117]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#117]: https://github.com/savvy-web/silk-scenario-single/pull/117
+
 ## 1.0.0
 
 ### Breaking Changes

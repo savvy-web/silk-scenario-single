@@ -1,5 +1,19 @@
 # @savvy-web/silk-scenario-single
 
+## 1.1.0
+
+### Features
+
+- A second change from the release scenario, never merged.
+
+### Bug Fixes
+
+- A first change from the release scenario, never merged.
+
+### Thanks
+
+Thanks to [@silk-scenario-runner\[bot\]](<[@silk-scenario-runner[bot]](https://github.com/silk-scenario-runner%5Bbot%5D)>) for their contributions!
+
 ## 1.0.0
 
 ### Breaking Changes

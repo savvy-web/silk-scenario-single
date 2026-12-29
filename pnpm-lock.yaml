@@ -6,8 +6,8 @@ importers:
   .:
     configDependencies:
       '@savvy-web/pnpm-plugin-silk':
-        specifier: 6.3.0
-        version: 6.3.0
+        specifier: 6.4.0
+        version: 6.4.0
     packageManagerDependencies:
       pnpm:
         specifier: 12.30.1
@@ -103,8 +103,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@savvy-web/pnpm-plugin-silk@6.3.0':
-    resolution: {integrity: sha512-rSP9uH78Mvi2ymlOtU5LNPyjdaincOqCn74eDdk3L6jiHgkEs/+bYCxuVdYeUe/adZ7BThcAPoyQfJZ7/YERCQ==}
+  '@savvy-web/pnpm-plugin-silk@6.4.0':
+    resolution: {integrity: sha512-i7w923F5SLwGeQXbQZoRvJd0Vz6sHmp7tUx9/xM5D+i356HF0+Lu0X+j9gxGcRHCwCwFWflAI07o+9mASwYmTg==}
 
   pnpm@12.30.1:
     resolution: {integrity: sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==}
@@ -161,7 +161,7 @@ snapshots:
   '@pnpm/exe.win32-x64@12.30.1':
     optional: true
 
-  '@savvy-web/pnpm-plugin-silk@6.3.0': {}
+  '@savvy-web/pnpm-plugin-silk@6.4.0': {}
 
   pnpm@12.30.1:
     optionalDependencies:
@@ -192,10 +192,10 @@ settings:
 catalogs:
   silk:
     '@savvy-web/silk':
-      specifier: ^6.3.0
+      specifier: ^6.4.0
       version: 6.4.0
 
-pnpmfileChecksum: sha256-JXtHm6rkFLfjUoNWtEjt30SsUbuz9kK/VdeWIGhfKno=
+pnpmfileChecksum: sha256-VkMEH2B7JmFYhkYUdbaExb/iYrJtXSxFZFUvdjOcU2I=
 
 importers:
 

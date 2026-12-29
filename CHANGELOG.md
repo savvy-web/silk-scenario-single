@@ -1,5 +1,15 @@
 # @savvy-web/silk-scenario-single
 
+## 1.0.1
+
+### Bug Fixes
+
+- A first change from the release scenario, never merged.
+
+### Thanks
+
+Thanks to [@silk-scenario-runner\[bot\]](<[@silk-scenario-runner[bot]](https://github.com/silk-scenario-runner%5Bbot%5D)>) for their contributions!
+
 ## 1.0.0
 
 ### Breaking Changes
@@ -13,8 +23,7 @@
 ### Bug Fixes
 
 - A fix that arrives right behind another. [#113][#113]
-
-* A second change, to open the release pull request on staging. [#110][#110]
+- A second change, to open the release pull request on staging. [#110][#110]
 
 ### Thanks
 
